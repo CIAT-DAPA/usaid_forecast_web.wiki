@@ -1,4 +1,5 @@
-Home
+* Home
+* Arquitectura
 * Instalación
 * Web Admin
 * WebAPI
