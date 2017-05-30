@@ -1,1 +1,0 @@
-Este componente es un servicio web el cual permite obtener información tanto histórica como de pronósticos agroclimáticos.
